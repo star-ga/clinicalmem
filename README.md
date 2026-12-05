@@ -601,10 +601,3 @@ This roadmap is intentionally honest. The document-level surface is mature; the 
 Apache-2.0 &mdash; see [LICENSE](LICENSE). Includes the explicit patent grant clause that healthcare procurement and regulatory teams require for hospital deployment.
 
 Built on [mind-mem](https://github.com/star-ga/mind-mem) (Apache 2.0) by [STARGA Inc.](https://star.ga)
-
-
-## Cryptographic agility and evidence continuity (2026-12-05)
-
-Status: BACKLOG / NOT_RUN. Extend existing ownership and interfaces; all eligible new implementation and tests Pure MIND. Existing security and release gates prevail. No production migration authorized.
-
-Extend the existing audit-chain roadmap with explicit algorithm/profile versions and qualified evidence renewal before retirement, preserving original clinical record identifiers, audit lineage, consent and deletion/retention controls. Validate only synthetic data for this change; test altered record, broken chain, unknown profile and interrupted renewal. Do not treat signatures or hashes as clinical correctness, privacy or regulatory certification. No production migration or patient-data processing authorized.
